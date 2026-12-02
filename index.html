@@ -83,6 +83,7 @@
       opacity: 0;
       visibility: hidden;
       pointer-events: none;
+      display: none;
     }
   </style>
 </head>
@@ -94,12 +95,12 @@
   </div>
 
   <!-- Sistem PRISM (Google Apps Script) -->
-  <iframe id="app-frame" src="https://script.google.com/a/macros/akm.gov.my/s/AKfycbxsxH4r_k9TwT7O8K4wBJFZE3tA0UFrdcl_iQckUxrV9M17IKP36eJYITTH6xusBHG_/exec"></iframe>
+  <iframe id="app-frame" src="https://script.google.com/macros/s/AKfycbxsxH4r_k9TwT7O8K4wBJFZE3tA0UFrdcl_iQckUxrV9M17IKP36eJYITTH6xusBHG_/exec" allow="geolocation; microphone; camera"></iframe>
 
   <script>
     document.addEventListener('DOMContentLoaded', function () {
       const splash = document.getElementById('splash-screen');
-      // Animasi berjalan selama 5 saat (5000ms), kemudian mendedahkan paparan log masuk
+      // Animasi berjalan selama 4.6 saat, kemudian mendedahkan paparan log masuk
       setTimeout(function () {
         splash.classList.add('fade-out');
       }, 4600);
